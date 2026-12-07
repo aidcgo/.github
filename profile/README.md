@@ -1,0 +1,44 @@
+# AIDC GO Engineering — Public Acceptance Checklists & Reference Diagrams
+
+Use these checklists when preparing a sample, recording its exact configuration and deciding whether a result can be repeated on the next unit.
+
+## Public engineering repositories
+
+- [PX-388 label printing and EPC encoding](https://github.com/aidcgo/px388-handheld-zpl-uhf-rfid-printer-checklist) — Choose media, migrate printer templates and reconcile optional EPC writes against independent readback.
+- [PX-60 scan and print](https://github.com/aidcgo/px60-thermal-printer-scan-guide) — Check scan input, print output and job handling on a handheld thermal printer.
+- [Vehicle power and recorder wiring](https://github.com/aidcgo/vehicle-tablet-acc-mdvr-wiring-checklist) — Record the harness, ignition state and recorder configuration used in a vehicle bench test.
+- [Android HMI peripheral integration](https://github.com/aidcgo/android-hmi-kiosk-ble-serial-checklist) — Test reader, peripheral and controller handoffs on an Android panel PC.
+- [Handheld RFID reader and sled integration](https://github.com/aidcgo/rfid-handheld-sled-integration-index) — Check reader-to-host compatibility, regional configuration and repeated inventory reads.
+
+## Hardware selection centers and English PDFs
+
+| Hardware family | Selection reference |
+| --- | --- |
+| [Vehicle-mounted tablets](https://www.aidcgo.com/products/vehicle-mounted-tablets/) | [English selection guide (PDF)](https://www.aidcgo.com/wp-content/themes/aidcgo-blocks/assets/AIDC-GO-Vehicle-Mounted-Terminal-Selection-Guide-2026.pdf) |
+| [Industrial panel PCs](https://www.aidcgo.com/products/industrial-panel-pcs/) | [English selection guide (PDF)](https://www.aidcgo.com/wp-content/themes/aidcgo-blocks/assets/AIDC-GO-Industrial-Panel-PC-Selection-Guide-2026.pdf) |
+| [Industrial rugged tablets](https://www.aidcgo.com/products/rugged-tablets/) | [English selection guide (PDF)](https://www.aidcgo.com/wp-content/themes/aidcgo-blocks/assets/AIDC-GO-Rugged-Tablet-Selection-Guide-2026.pdf) |
+| [Rugged notebooks and detachable computers](https://www.aidcgo.com/products/rugged-notebooks/) | [English selection guide (PDF)](https://www.aidcgo.com/wp-content/themes/aidcgo-blocks/assets/AIDC-GO-Rugged-Notebook-Selection-Guide-2026.pdf) |
+| [Outdoor rugged tablets](https://www.aidcgo.com/products/outdoor-rugged-tablets/) | Compare the outdoor models in the selection center. |
+
+For printer media, power and interface specifications, use the [PX-388 detailed technical reference (PDF)](https://www.aidcgo.com/wp-content/themes/aidcgo-blocks/assets/datasheets/aidcgo-px-388-detailed-technical-reference-en.pdf).
+
+## Bench videos
+
+- [PX-60 scan-to-print bench test](https://www.aidcgo.com/product/aidcgo-px-60/#scan-print-bench-test) follows a scan through to the printed output.
+- [PX-388 setup and label detection](https://www.aidcgo.com/product/aidcgo-px-388/#px388-setup-video) shows battery installation, roll loading and one-at-a-time dispensing on the peeler build.
+
+## Engineering reference drawings
+
+Use the model-specific views to locate visible housings and check nominal enclosure dimensions. Confirm mounting details against the project drawing before fabrication.
+
+- [RT-D10R enclosure and bottom-edge interfaces](https://www.aidcgo.com/products/rt-d10r-10-1-inch-android-industrial-panel-pc/#engineering-drawings-title)
+- [RT-V82T tablet body and VH82 dock power and interfaces](https://www.aidcgo.com/products/rt-v82t-8-inch-android-vehicle-mounted-tablet/#engineering-drawings-title)
+- [RT-V10T rear enclosure and connector housings](https://www.aidcgo.com/products/rt-v10t-10-1-inch-android-vehicle-mounted-tablet/#engineering-drawings-title)
+- [RT-V80T rear enclosure and connector housings](https://www.aidcgo.com/products/rt-v80t-8-inch-android-vehicle-mounted-tablet/#engineering-drawings-title)
+- [RT-V10J rear enclosure and connector housings](https://www.aidcgo.com/products/rt-v10j-10-1-inch-windows-vehicle-mounted-tablet/#engineering-drawings-title)
+- [RT-V80J rear enclosure and connector housings](https://www.aidcgo.com/products/rt-v80j-8-inch-windows-vehicle-mounted-tablet/#engineering-drawings-title)
+- [PX-388 components and nominal enclosure dimensions](https://www.aidcgo.com/product/aidcgo-px-388/#engineering-drawings-title)
+
+## Official channels
+
+[AIDC GO](https://www.aidcgo.com/) · [DEV Community](https://dev.to/aidcgo) · [Hashnode](https://aidcgo.hashnode.dev/)
