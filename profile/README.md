@@ -10,6 +10,29 @@ Use these checklists when preparing a sample, recording its exact configuration 
 - [Android HMI peripheral integration](https://github.com/aidcgo/android-hmi-kiosk-ble-serial-checklist) — Test reader, peripheral and controller handoffs on an Android panel PC.
 - [Handheld RFID reader and sled integration](https://github.com/aidcgo/rfid-handheld-sled-integration-index) — Check reader-to-host compatibility, regional configuration and repeated inventory reads.
 
+## Field acceptance by workflow
+
+### PX-388 scan and print
+
+Start with the label that must pass inspection at the end of the job.
+
+| Sample task | What to verify |
+| --- | --- |
+| [Retail shelf and near-expiry labels](https://www.aidcgo.com/solutions/retail-price-markdown-handheld-label-printer/) | Check whether a markdown applies to a whole shelf or one dated pack, then scan the applied label at a test checkout. |
+| [Replacement apparel hangtags](https://www.aidcgo.com/solutions/apparel-uhf-rfid-hangtag-handheld-encoding/) | On the optional regional UHF build, compare the EPC on the attached tag with the expected item record using a separate reader. |
+| [Carton relabeling at 3PL receiving](https://www.aidcgo.com/solutions/3pl-warehouse-carton-relabeling-handheld-printer/) | Rescan the label after applying it to the target carton. On a peeler build, record the label-removal signal separately. |
+
+For a fleet decision, the [integrated handheld and Bluetooth belt printer comparison](https://www.aidcgo.com/resources/all-in-one-handheld-printer-vs-pda-plus-bluetooth-printer-tco/) uses the same workload to compare handover time, recovery and spare equipment.
+
+### Handover and record integrity
+
+| Setting | Workflow guides |
+| --- | --- |
+| Assembly and maintenance | [Release the current work instruction at an assembly station](https://www.aidcgo.com/solutions/electronic-work-instructions-esop-station-panel-pc/) · [Carry an aircraft maintenance task card across shifts](https://www.aidcgo.com/solutions/aircraft-maintenance-task-card-rugged-tablet/) |
+| Healthcare and life sciences | [Reconcile hospital supply issues and returns](https://www.aidcgo.com/solutions/hospital-supply-room-issue-return-terminal/) · [Match received lots to cold-chain logger records](https://www.aidcgo.com/solutions/pharma-cold-chain-receiving-logger-tablet/) · [Acknowledge a lot at a cleanroom transfer window](https://www.aidcgo.com/solutions/biopharma-cleanroom-material-transfer-terminal/) |
+| Transport and inspection | [Hand voyage files and open notes to the next watch](https://www.aidcgo.com/solutions/vessel-bridge-voyage-handover-tablet/) · [Check location and device eligibility for a dangerous-goods handover](https://www.aidcgo.com/solutions/dangerous-goods-transport-zone-2-terminal/) · [Trace a cargo discrepancy to its manifest](https://www.aidcgo.com/solutions/border-cargo-inspection-manifest-tablet/) |
+| Emergency response | [Reconcile an offline incident timeline at shift change](https://www.aidcgo.com/solutions/emergency-response-offline-incident-handover-terminal/) |
+
 ## Hardware selection centers and English PDFs
 
 | Hardware family | Selection reference |
