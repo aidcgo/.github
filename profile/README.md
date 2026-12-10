@@ -65,3 +65,23 @@ Use the model-specific views to locate visible housings and check nominal enclos
 ## Official channels
 
 [AIDC GO](https://www.aidcgo.com/) · [DEV Community](https://dev.to/aidcgo) · [Hashnode](https://aidcgo.hashnode.dev/)
+
+## Español (Latinoamérica)
+
+- [Cambio de cliente en el andén: conciliar la caja con la etiqueta nueva](https://www.aidcgo.com/es/resources/reetiquetado-cajas-3pl-cambio-cliente-anden/)
+- [Faena minera: entregar fotos y hallazgos tras una ronda sin red](https://www.aidcgo.com/es/resources/tablet-mineria-inspeccion-faena-sin-conexion/)
+- [Parcelas agrícolas: revisar el sistema de coordenadas al exportar puntos RTK](https://www.aidcgo.com/es/resources/tablet-rtk-linderos-parcelas-exportacion-coordenadas/)
+- [Estación MES: asignar la primera pieza tras el cambio de orden](https://www.aidcgo.com/es/resources/panel-pc-industrial-mes-cambio-orden-estacion/)
+- [Cámara fría: recuperar la tarea del montacargas después de reconectar](https://www.aidcgo.com/es/resources/terminal-montacargas-camara-fria-reconexion-escaneo/)
+- [Mantenimiento: entregar el informe sin conexión por una base con red](https://www.aidcgo.com/es/resources/tablet-uso-rudo-mantenimiento-base-informe-sin-red/)
+
+## Português (Brasil)
+
+- [Impressão no coletor ou na cintura: conferir o destino após a troca de turno](https://www.aidcgo.com/pt-br/resources/coletor-com-impressora-etiqueta-ou-impressora-de-cintura/)
+- [Protheus: conferir o recibo da tarefa após a queda da sessão](https://www.aidcgo.com/pt-br/resources/coletor-protheus-troca-turno-sessao-e-confirmacao/)
+- [Câmara fria: testar leitura, condensação e retorno à doca](https://www.aidcgo.com/pt-br/resources/coletor-camara-fria-transicao-condensacao-recarga/)
+- [Hidrômetros: separar segunda via e lançamento da leitura](https://www.aidcgo.com/pt-br/resources/coletor-hidrometros-leitura-emissao-conta-campo/)
+- [SAP EWM: retomar a tela RF sem duplicar a confirmação](https://www.aidcgo.com/pt-br/resources/coletor-sap-ewm-tela-rf-retomada-confirmacao/)
+- [Mapas de talhão: conciliar duas versões coletadas sem rede](https://www.aidcgo.com/pt-br/resources/tablet-robusto-agricultura-mapas-talhao-sem-rede/)
+- [Troca de IHM: conferir recorte e vedação frontal do painel](https://www.aidcgo.com/pt-br/resources/panel-pc-industrial-ihm-troca-painel-recorte-vedacao/)
+- [Celular compartilhado: retomar o inventário após restaurar a permissão Bluetooth](https://www.aidcgo.com/pt-br/resources/sled-rfid-celular-compartilhado-troca-turno-inventario/)
