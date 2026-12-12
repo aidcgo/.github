@@ -85,3 +85,36 @@ Use the model-specific views to locate visible housings and check nominal enclos
 - [Mapas de talhão: conciliar duas versões coletadas sem rede](https://www.aidcgo.com/pt-br/resources/tablet-robusto-agricultura-mapas-talhao-sem-rede/)
 - [Troca de IHM: conferir recorte e vedação frontal do painel](https://www.aidcgo.com/pt-br/resources/panel-pc-industrial-ihm-troca-painel-recorte-vedacao/)
 - [Celular compartilhado: retomar o inventário após restaurar a permissão Bluetooth](https://www.aidcgo.com/pt-br/resources/sled-rfid-celular-compartilhado-troca-turno-inventario/)
+
+## Deutsch (DACH) · Leitfäden zur Geräteauswahl
+
+Welche Prüfung entscheidet über die Freigabe eines Musters? Wählen Sie den passenden Leitfaden für Ihren Einsatz in Deutschland, Österreich oder der Schweiz.
+
+These German-language guides pair a purchasing question with a sample test. Each guide covers the checks for Germany and Austria separately from those for Switzerland.
+
+### Etikettendruck und UHF-RFID
+
+- [Wo landet das erste Etikett nach dem Schichtwechsel?](https://www.aidcgo.com/de/resources/mde-geraet-etikettendrucker-schichtwechsel/) — Compare the PX-388 with a handheld and belt printer. Count misrouted jobs and duplicate labels.
+- [Zwei oder vier Zoll für die breiteste ZPL-Vorlage?](https://www.aidcgo.com/de/resources/etikettendrucker-druckbreite-zpl-rand-pruefen/) — Print the widest layout and check the last barcode and its quiet zone.
+- [Den EPC eines Ersatzetiketts unabhängig gegenlesen](https://www.aidcgo.com/de/resources/rfid-etiketten-epc-schreiben-gegenlesen/) — Match the new tag to one garment and verify that the old identifier is retired.
+- [Welche Tags stammen aus dem Nachbargang?](https://www.aidcgo.com/de/resources/uhf-rfid-inventur-nachbargang-fehllesungen/) — Use a known set of tags to separate missed items from stray reads.
+- [Welche Inventur öffnet die App nach dem Schichtwechsel?](https://www.aidcgo.com/de/resources/rfid-aufsteckleser-schichtwechsel-bluetooth-berechtigung/) — Restore Bluetooth access on a shared phone and check which shift’s count resumes.
+
+### Stapler und Werkstatt
+
+- [Zündplus und Kabelbaum am ersten Stapler prüfen](https://www.aidcgo.com/de/resources/staplerterminal-zuendplus-kabelbaum-erstfahrzeug/) — Restart the terminal and look for the same open transport order.
+- [Funkabriss am Kühlhaustor – wird der Scan doppelt gebucht?](https://www.aidcgo.com/de/resources/staplerterminal-tiefkuehllager-kondenswasser-funkabriss/) — Check screen visibility and confirm that a repeated scan posts just once.
+- [Werkstatt-Notebook mit RS-232 und zwei LAN-Anschlüssen](https://www.aidcgo.com/de/resources/werkstatt-notebook-rs232-zwei-lan-anschluesse/) — Keep the diagnostic and workshop networks separate and match each log to its work order.
+
+### Montage und Materialübergabe
+
+- [Passen Einbauausschnitt und Frontdichtung zum neuen Panel-PC?](https://www.aidcgo.com/de/resources/panel-pc-schaltschrankausschnitt-frontdichtung/) — Check the cutout, fasteners and cable clearance against the drawing for the ordered variant.
+- [Welche Arbeitsanweisung sehen die beiden Montageplätze?](https://www.aidcgo.com/de/resources/digitale-arbeitsanweisung-versionswechsel-esop/) — Withdraw one revision and check the visible version and sign-off role after an offline login.
+- [Zu welchem MES-Auftrag gehört das erste Teil?](https://www.aidcgo.com/de/resources/mes-terminal-auftragswechsel-erstteil-quittung/) — Switch orders, reconnect and check that the first part posts once to the new order.
+- [Chargenübergabe auf der unreinen Seite dokumentieren](https://www.aidcgo.com/de/resources/materialuebergabe-unreine-seite-chargennummer/) — Use a test batch to check both roles, withdrawal and rescanning at the approved recording point.
+
+### Tablets und Stromversorgung
+
+- [ATEX-Tablet für Zone 2 anhand der Bestellvariante prüfen](https://www.aidcgo.com/de/resources/atex-tablet-zone-2-bestellvariante-zubehoer/) — Match the nameplate and accessories to the documentation. Rehearse the handover only in the designated safe area.
+- [Kommt der Offline-Wartungsbericht mit allen Fotos an?](https://www.aidcgo.com/de/resources/industrie-tablet-wartungsbericht-offline-dockingstation/) — Check dock connectivity, reconcile attachments and verify a single receipt.
+- [Wie viele Ersatzakkus sind zum Schichtwechsel bereit?](https://www.aidcgo.com/de/resources/vierfach-akkuladegeraet-tablet-schichtbetrieb/) — Time all four occupied charging bays and compare the available packs with the next shift’s needs.
