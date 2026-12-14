@@ -118,3 +118,34 @@ These German-language guides pair a purchasing question with a sample test. Each
 - [ATEX-Tablet für Zone 2 anhand der Bestellvariante prüfen](https://www.aidcgo.com/de/resources/atex-tablet-zone-2-bestellvariante-zubehoer/) — Match the nameplate and accessories to the documentation. Rehearse the handover only in the designated safe area.
 - [Kommt der Offline-Wartungsbericht mit allen Fotos an?](https://www.aidcgo.com/de/resources/industrie-tablet-wartungsbericht-offline-dockingstation/) — Check dock connectivity, reconcile attachments and verify a single receipt.
 - [Wie viele Ersatzakkus sind zum Schichtwechsel bereit?](https://www.aidcgo.com/de/resources/vierfach-akkuladegeraet-tablet-schichtbetrieb/) — Time all four occupied charging bays and compare the available packs with the next shift’s needs.
+
+## Français · Guides de sélection technique (FR / BE / CH / QC)
+
+Choisissez l’essai qui correspond à votre opération. Chaque guide distingue les vérifications à mener en France et en Belgique, en Suisse romande et au Québec.
+
+### Réception, impression et retours
+
+- [À quel quai sortira la prochaine étiquette ?](https://www.aidcgo.com/fr/resources/terminal-mobile-imprimante-etiquettes-quai-reception/) — Comparez le terminal tout-en-un et l’imprimante de ceinture lors d’une relève sur deux quais.
+- [Deux ou quatre pouces pour imprimer le dernier code à barres sans rogner sa zone de silence ?](https://www.aidcgo.com/fr/resources/imprimante-etiquettes-zpl-largeur-imprimable-zone-silence/) — Imprimez le modèle ZPL le plus large et contrôlez la zone de silence du dernier code.
+- [Comment remplacer une étiquette RFID sans enregistrer deux retours ?](https://www.aidcgo.com/fr/resources/reencoder-etiquette-rfid-retour-article-epc/) — Vérifiez le nouvel EPC avec un second lecteur, puis présentez de nouveau l’ancienne étiquette.
+
+### Inventaire RFID et conduite de chariots
+
+- [La bonne quantité de palettes cache-t-elle une erreur d’allée ?](https://www.aidcgo.com/fr/resources/lecteur-rfid-uhf-inventaire-palettes-voisines/) — Comparez les EPC attendus et les EPC lus dans chaque allée, y compris ceux de la zone d’attente.
+- [Sur un smartphone partagé, quelle équipe reçoit les lectures RFID après la relève ?](https://www.aidcgo.com/fr/resources/lecteur-rfid-smartphone-changement-equipe-bluetooth/) — Retirez puis rétablissez l’autorisation Bluetooth et contrôlez la liste qui reçoit les lectures.
+- [Comment reprendre une mission sur un chariot de secours sans déplacer deux fois le stock ?](https://www.aidcgo.com/fr/resources/terminal-embarque-chariot-elevateur-reprise-mission/) — Contrôlez le faisceau et l’alimentation après contact avant de reprendre la mission sur un autre véhicule.
+- [Au retour de la chambre froide, quand le cariste doit-il rescanner le colis ?](https://www.aidcgo.com/fr/resources/terminal-chambre-froide-scan-retour-quai/) — Distinguez un échec de décodage, une lecture en attente et un mouvement déjà enregistré.
+
+### Postes de production et traçabilité
+
+- [Le nouveau Panel PC tiendra-t-il dans la porte de l’armoire ?](https://www.aidcgo.com/fr/resources/panel-pc-encastrable-ip65-face-avant-decoupe-armoire/) — Vérifiez la découpe, la compression du joint avant et le passage des câbles sur une porte témoin.
+- [À quel ordre le terminal MES attribue-t-il la première pièce après un changement de série ?](https://www.aidcgo.com/fr/resources/terminal-mes-premiere-piece-apres-changement-ordre/) — Retardez la confirmation de l’ordre précédent et vérifiez que la première pièce du nouvel ordre est comptée une seule fois.
+- [Une instruction de travail retirée peut-elle encore être validée au poste ?](https://www.aidcgo.com/fr/resources/instructions-travail-numeriques-retrait-version-poste/) — Placez un poste hors ligne pendant la publication et comparez les droits de validation à la reconnexion.
+- [Après annulation au sas matériel, quel enregistrement prouve la remise du lot ?](https://www.aidcgo.com/fr/resources/sas-materiel-enregistrement-lot-cote-non-propre/) — Testez la remise et son annulation avec un lot fictif, côté non propre, à un poste autorisé.
+
+### Maintenance et préparation des interventions
+
+- [Quelle tablette présenter au contrôle avant un chargement en Zone 2 ?](https://www.aidcgo.com/fr/resources/tablette-atex-zone-2-dossier-variante-accessoires/) — Comparez la référence commandée, la plaque et les accessoires au dossier technique. Répétez la remise en zone sûre désignée.
+- [Quel PC portable durci pour relever un instrument sans mélanger les dossiers de maintenance ?](https://www.aidcgo.com/fr/resources/pc-portable-durci-rs232-deux-ports-ethernet-atelier/) — Vérifiez le port série, la séparation des deux réseaux Ethernet et le classement des relevés par intervention.
+- [Comment vérifier les photos d’un rapport hors ligne au retour sur la station d’accueil ?](https://www.aidcgo.com/fr/resources/tablette-durcie-rapport-intervention-hors-ligne-station-accueil/) — Distinguez recharge et synchronisation, puis rattachez chaque photo au bon équipement.
+- [Combien de batteries pourra-t-on distribuer à la relève avec un chargeur à quatre emplacements ?](https://www.aidcgo.com/fr/resources/chargeur-quatre-batteries-tablettes-releve-equipes/) — Mesurez la charge des quatre batteries ensemble et comptez celles qui sont prêtes à l’heure prévue.
